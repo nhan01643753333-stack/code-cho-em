@@ -1,0 +1,70 @@
+NINJA WAR OFFLINE - HUONG DAN
+Phien ban: v5 - build 17/12/2026 (moi nhat)
+
+CACH KIEM TRA BAN MOI:
+- Mo game, nhin TIEU DE TAB trinh duyet phai ghi: "Ninja War - Offline v5 (17/12/2026)"
+- Neu chi ghi "Ninja War - Offline" (khong co v5) => ban dang chay la ban CU, phai cap nhat.
+
+CACH CAI / CAP NHAT (giu nguyen 500MB tai nguyen, KHONG tai lai):
+1) Tat game.
+2) Giai nen de vao thu muc cu, chon "Ghi de / Replace" tat ca.
+3) Windows: bam Chay_game.bat   |   Linux: ./nwar-offline-linux
+4) Lan dau mo may khac: se tu tai tai nguyen (~500MB) tu nwar.pro.vn, sau do KHONG can mang.
+5) Giu cua so den (console) mo trong khi choi, tat cua so = tat game.
+6) Tien trinh luu that ra file save.json canh file chay. Tat mo lai van con nguyen.
+
+DA SUA TRONG BAN NAY (v5):
+
+1. Bang chon tuong khi danh ai (Khiêu chiến -> chon 5 tuong)
+   - Truoc: ket o "Dang tai so luot khieu chien", khong mo duoc bang chon tuong.
+   - Nay: mo duoc, chon tuong, vao tran, danh xong tra ket qua binh thuong.
+
+2. Tuong len cap
+   - Truoc: doc sai bang cap do nen tuong khong bao gio len cap.
+   - Nay: thang tran + dung sach kinh nghiem deu len cap dung, chi so tang theo cap.
+
+3. Hoat dong (Vong quay bi kip)
+   - Truoc: bang hoat dong trong tron.
+   - Nay: co Vong quay bi kip, quay bang vang hoac kim cuong, quay 10 luot giam 10%, 100 luot giam 20%.
+   - Bang hoat dong khong con bi dong/mat phan hoi khi mo.
+
+4. Mua vang (o vang bam dau +)
+   - Truoc: tru kim cuong nhung vang khong tang.
+   - Nay: tru dung gia, cong dung so vang, so luot mua trong ngay tang dung.
+
+5. Hop qua / thuong khi xong ai
+   - Truoc: type vang/kim cuong bi bo qua nen hop qua khong cong gi.
+   - Nay: hop qua chuong (lan dau hoac 3 sao) cong dung vang/kim cuong.
+   - Moi ai deu roi 4-7 mon (trang bi + vat pham), ai dau roi nhieu hon.
+
+6. Tui do / bang nhan vat / truong ninja
+   - Truoc: server tra sai goi du lieu bi kip -> game treo, khong mo duoc.
+   - Nay: mo binh thuong, mac/thao trang bi + bi kip duoc, chi so cap nhat ngay.
+
+7. Shop Bi Kip
+   - 6 o hang hien du, mua duoc, lam moi duoc (vang/kim cuong), mua the luc duoc.
+
+8. Nang cap
+   - Nang chieu thuc (tru dung gia theo cap), nang pham chat, tay tuy.
+
+9. Nhiem vu
+   - Khong gioi han so lan, thang xong tra nhiem vu moi lien tuc, co vang/EXP/roi do.
+
+10. The luc
+   - Hoi 1 diem/12 giay, thang tran +5, len cap +20 => cay lien tuc khong bi chan.
+
+11. SAVE sau khi tat game
+   - Truoc: moi lan mo la doi cong nen trinh duyet coi nhu may moi -> mat tien trinh.
+   - Nay: cong co dinh + luu that ra save.json canh file chay. Test 2 phien lien tiep: tat mo lai van dung vang/cap/do.
+
+12. Chu ky nang bi cat
+   - Khung mo ta rong hon, tu thu nho co chu -> doc duoc het, khong tran ra ngoai man hinh.
+
+CHUYEN TIEN TRINH GIUA PC VA DIEN THOAI:
+- Trong game goc phai duoi co 3 nut: "Xuất save" / "Nhập save" / "Dán save".
+- PC -> dien thoai: bam Xuat save (ra file .json trong thu muc Download) -> copy sang may kia -> bam Nhap save.
+- Khong muon chon file: copy noi dung file save -> bam Dan save -> dan vao.
+
+CON THIEU (can may chu that, da bo ra ngoai):
+- Bang hoi, PvP dau truong, BXH, su kien cong dong, nap tien.
+- Phan choi don (cot truyen, leo thap, nhiem vu, san luyen, shop, nang cap) giu nguyen va choi offline.
